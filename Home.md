@@ -39,7 +39,7 @@ html版は[こちら](https://srtakagi.github.io/hyogo_wildlife_data_public/)か
 * [シカ被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/sika_higai_summary.pdf)
 * [イノシシ被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/boar_higai_summary.pdf)
 * [サル被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/saru_higai_summary.pdf)
-* [クマ被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/bear_higai_summary.pdf)
+* [クマ被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/kuma_higai_summary.pdf)
 * [アライグマ被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/raccoon_higai_summary.pdf)
 * [ハクビシン被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/hakubishin_higai_summary.pdf)
 * [ヌートリア被害状況の推移](https://github.com/srtakagi/hyogo_wildlife_data_public/blob/main/pages/data/excel/nutria_higai_summary.pdf)
